@@ -17,6 +17,8 @@ title: About
 
 <h2>News</h2>
 <ul>
+  
+  <li><span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-brass);">Dec 2026</span> — New paper published at Spatial Statistics: <a href="https://www.sciencedirect.com/science/article/pii/S2211675326001193?via%3Dihub" target="_blank">DOI:10.1016/j.spasta.2026.101072</a>.</li>
   <li><span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-brass);">Nov 2026</span> — Received the Department of Statistical Sciences Teaching Assistant Award for outstanding performance and dedication as a Teaching Assistant.</li>
   <li><span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-brass);">Jun 2026</span> — Paper accepted to the International Conference on Statistics, Data Science, and Computing for the Environment and Climate Change in Mexico City.</li>
   <li><span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-brass);">May 2026</span> — Gave a talk at the  <a href="https://bbseminar.utstat.utoronto.ca" target="_blank">Brown Bag Seminar</a> on forecasting rapid intensification of Tropical Cyclones.</li>
