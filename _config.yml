@@ -12,11 +12,10 @@ author: "Yovna Junglee"
 nav:
   - title: About 
     url: /
- # - title: CV
- #   url: /cv/
   - title: Other
     url: /other/
-
+ # - title: CV
+ #   url: /cv/
 
 # Build settings
 markdown: kramdown
