@@ -12,8 +12,8 @@ author: "Yovna Junglee"
 nav:
   - title: About 
     url: /
-  - title: CV
-    url: /cv/
+ # - title: CV
+ #   url: /cv/
   - title: Other
     url: /other/
 
