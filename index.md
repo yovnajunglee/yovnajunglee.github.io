@@ -15,7 +15,7 @@ title: About
   </div>
 </div>
 
-<h2>News</h2>
+<h2>Updates</h2>
 <ul>
   <li><span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-brass);">Dec 2026</span> — New paper published at Spatial Statistics: <a href="https://www.sciencedirect.com/science/article/pii/S2211675326001193?via%3Dihub" target="_blank">DOI:10.1016/j.spasta.2026.101072</a>.</li>
   <li><span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-brass);">Dec 2026</span>
